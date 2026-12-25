@@ -41,4 +41,4 @@ jobs:
           echo "$valid/$total valid, $invalid warnings"
 
       - name: Check spec version
-        run: grep -q '^**Version:**' docs/specifications/gpu-performance-spec.md && echo "Spec version found"
+        run: grep -q '^**Version:**' docs/archive/superseded-2026-09-01/gpu-performance-spec.md && echo "Spec version found"
