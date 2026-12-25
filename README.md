@@ -62,7 +62,7 @@ The 32B model achieves 90.85% on HumanEval — near state-of-the-art code genera
 
 - Linux with NVIDIA GPU (CUDA 12.0+)
 - [forjar](https://github.com/paiml/forjar) — declarative deployment tool
-- [probador](https://github.com/paiml/probador) — load testing and scoring tool
+- [probador](https://crates.io/crates/probador) — load testing and scoring tool
 - The model: `qwen2.5-coder-1.5b-instruct-q4_k_m.gguf` from HuggingFace
 
 ### Quick Benchmark (single runtime)
@@ -159,6 +159,6 @@ Quality scoring uses absolute thresholds (not relative rankings), with jitter pe
 
 The full 414-item performance specification documents every optimization attempt, including 16 kernel fusion approaches that were tested and falsified:
 
-[gpu-performance-spec.md](docs/specifications/gpu-performance-spec.md) (v6.34.0)
+gpu-performance-spec.md (v6.34.0)
 
 This follows Popperian falsification methodology — every claim has a prediction that can be disproved by measurement. The spec includes profiling data, root cause analyses, and academic references for the architectural decisions.
